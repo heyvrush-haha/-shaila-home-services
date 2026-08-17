@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reliable cook and maid services for residents of your society.">
+  <title>Shaila Home Services | Cook & Maid Services</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="#home">Shaila Home Services</a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#why-us">Why Us</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="nav-cta">Enquire</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="container hero-grid">
+    <div>
+      <p class="eyebrow">LOCAL • TRUSTED • CONVENIENT</p>
+      <h1>Reliable help for your everyday home.</h1>
+      <p class="hero-copy">Looking for a cook or maid in your society? Shaila Home Services connects residents with dependable household support, making everyday life a little easier.</p>
+      <div class="actions">
+        <a class="button primary" href="#contact">Find Household Help</a>
+        <a class="button secondary" href="#services">View Services</a>
+      </div>
+      <div class="trust-row">
+        <span>✓ Society-focused service</span>
+        <span>✓ Flexible requirements</span>
+        <span>✓ Easy enquiries</span>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="card-icon">⌂</div>
+      <h2>Need help at home?</h2>
+      <p>Tell us what you need — cooking, cleaning, or regular household support.</p>
+      <a href="#contact" class="text-link">Send an enquiry →</a>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="section">
+  <div class="container">
+    <p class="eyebrow">OUR SERVICES</p>
+    <h2>Household support, made simple.</h2>
+    <div class="cards">
+      <article class="service-card">
+        <span class="service-number">01</span>
+        <h3>Cook Services</h3>
+        <p>Daily cooking support for breakfast, lunch, dinner, or customised household needs.</p>
+      </article>
+      <article class="service-card">
+        <span class="service-number">02</span>
+        <h3>Maid Services</h3>
+        <p>Regular cleaning and household assistance based on your preferred schedule.</p>
+      </article>
+      <article class="service-card">
+        <span class="service-number">03</span>
+        <h3>Flexible Requirements</h3>
+        <p>Discuss your timings, duties and frequency so the arrangement fits your home.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="why-us" class="section soft">
+  <div class="container split">
+    <div>
+      <p class="eyebrow">WHY HOMEHELP</p>
+      <h2>Built for people who live nearby.</h2>
+      <p>Finding household help often happens through word of mouth. This website gives residents one simple place to understand the services available and send an enquiry.</p>
+    </div>
+    <div class="check-list">
+      <div><b>01</b><span><strong>Local access</strong><br>Focused on residents in the same residential community.</span></div>
+      <div><b>02</b><span><strong>Clear expectations</strong><br>Share timings and requirements before starting.</span></div>
+      <div><b>03</b><span><strong>Easy contact</strong><br>No complicated process — just send an enquiry.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="container about">
+    <div>
+      <p class="eyebrow">ABOUT</p>
+      <h2>A simple local service with a personal touch.</h2>
+    </div>
+    <p>The service is operated by a local provider who helps residents find cooks and maids for their household needs. Because the service is based within the society, residents can enquire directly and discuss their requirements before making an arrangement.</p>
+  </div>
+</section>
+
+<section id="contact" class="section contact-section">
+  <div class="container contact-grid">
+    <div>
+      <p class="eyebrow">GET IN TOUCH</p>
+      <h2>Tell us what help you need.</h2>
+      <p>Fill in the form and we’ll get back to you to discuss availability, timings and requirements.</p>
+      <div class="contact-note">
+        <strong>Service area</strong>
+        <span>Ajmera</span>
+      </div>
+      <div class="contact-note">
+        <strong>Phone / WhatsApp</strong>
+        <span>+91 99615267</span>
+      </div>
+    </div>
+
+    <form id="enquiryForm" class="form-card">
+      <label>Name<input id="name" name="name" type="text" placeholder="Your name" required></label>
+      <label>Flat / Apartment<input id="flat" name="flat" type="text" placeholder="e.g. A-204" required></label>
+      <label>What do you need?
+        <select id="service" name="service" required>
+          <option value="">Select a service</option>
+          <option>Cook</option>
+          <option>Maid</option>
+          <option>Cook + Maid</option>
+          <option>Other household help</option>
+        </select>
+      </label>
+      <label>Message<textarea id="message" name="message" rows="4" placeholder="Tell us about your preferred timings and requirements"></textarea></label>
+      <button class="button primary full" type="submit">Send Enquiry</button>
+      <p id="formMessage" class="form-message" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container footer">
+    <span>© 2026 Shaila Home Services</span>
+    <span>Cook & Maid Services • Ajmera</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
